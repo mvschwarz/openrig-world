@@ -1,9 +1,9 @@
 {
   "productRepository": "https://github.com/mvschwarz/openrig",
-  "productCommit": "200187cce04e4fe47faf7d4ad8c9406d12b3992f",
+  "productCommit": "78e8058bfdddd90b08f3f292d4c00fa43351142b",
   "pluginPath": "packages/daemon/assets/plugins/openrig-core",
-  "pluginVersion": "0.1.41",
-  "pluginManifestSha256": "1b04f420419f3235ae9b77c2b4e68d62b86d42d8b4e8b5a23dab5729de76e4ff",
+  "pluginVersion": "0.1.42",
+  "pluginManifestSha256": "6992d80c934a9de8f9c0bb01f1907dae4cf1f237f951c60e71a10335e0e37701",
   "piUnselectedSkills": [
     "claude-compaction-restore"
   ],
@@ -208,7 +208,7 @@
       "path": "skills/openrig-user/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/openrig-user/SKILL.md",
       "mode": "100644",
-      "sha256": "6895496120c3841674a8d87451d71a0201215881836221afbc177798a903076c"
+      "sha256": "5021a391e79c4e43f475ebbea6c760c66ce57e4d0058bf9d10506fb4c88f6481"
     },
     {
       "path": "skills/orienting-to-an-inherited-seat/CHANGELOG.md",
@@ -286,7 +286,7 @@
       "path": "skills/session-compaction-and-restore/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/session-compaction-and-restore/SKILL.md",
       "mode": "100644",
-      "sha256": "b1cbf5f5b0d265336388615487aa6ef3c8f48395789c2692b41f8368227ee5f2"
+      "sha256": "8d1eba64ad1ee8a42827b4b8c0ba7cf297865f4bd65bb21586e125ef9d96ec9c"
     },
     {
       "path": "skills/software-for-agents/SKILL.md",
