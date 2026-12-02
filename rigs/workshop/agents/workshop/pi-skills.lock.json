@@ -1,9 +1,9 @@
 {
   "productRepository": "https://github.com/mvschwarz/openrig",
-  "productCommit": "78e8058bfdddd90b08f3f292d4c00fa43351142b",
+  "productCommit": "6ecc7cef48739a79248f5147687ff4f6797d53f2",
   "pluginPath": "packages/daemon/assets/plugins/openrig-core",
-  "pluginVersion": "0.1.42",
-  "pluginManifestSha256": "6992d80c934a9de8f9c0bb01f1907dae4cf1f237f951c60e71a10335e0e37701",
+  "pluginVersion": "0.1.43",
+  "pluginManifestSha256": "f644dffbe1f26466cc286bacc3f5bbd41cd807ed34ba51b8a58e6492a383928c",
   "piUnselectedSkills": [
     "claude-compaction-restore"
   ],
@@ -124,7 +124,7 @@
       "path": "skills/messaging-the-human/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/messaging-the-human/SKILL.md",
       "mode": "100644",
-      "sha256": "7eb801237a807457ef9c3fbd84142e05b839f1296d0a59404f2ab804aeddd162"
+      "sha256": "e0e12327701f4a742f023e6c5f55228564b6222876f68aaaa5091ce47072313c"
     },
     {
       "path": "skills/mission-slice-sop/SKILL.md",
@@ -208,7 +208,7 @@
       "path": "skills/openrig-user/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/openrig-user/SKILL.md",
       "mode": "100644",
-      "sha256": "5021a391e79c4e43f475ebbea6c760c66ce57e4d0058bf9d10506fb4c88f6481"
+      "sha256": "ede957c6db284556940a3643bc74e9f96609c172e2e8d16fe0be655332d03869"
     },
     {
       "path": "skills/orienting-to-an-inherited-seat/CHANGELOG.md",
@@ -250,13 +250,13 @@
       "path": "skills/retiring-and-inheriting-a-seat/CHANGELOG.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/retiring-and-inheriting-a-seat/CHANGELOG.md",
       "mode": "100644",
-      "sha256": "1756a0a6dadc015e2744b4c39a3e7cd08813d9d421e788e953ac5ad75b064197"
+      "sha256": "a36f949b7bcdbc10f9d2794cd9d3eeec1fbefada4cca6fe40588a0d632b7be58"
     },
     {
       "path": "skills/retiring-and-inheriting-a-seat/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/retiring-and-inheriting-a-seat/SKILL.md",
       "mode": "100644",
-      "sha256": "4945abbc7114bf268714bcc2f90fb22a86089f1e7df852e306d739d5df0be127"
+      "sha256": "3f78ba6e49ecd7828c02aefd026e9e8f480a709717c8b4ab0cef2364aec10819"
     },
     {
       "path": "skills/seat-continuity-and-handover/SKILL.md",
