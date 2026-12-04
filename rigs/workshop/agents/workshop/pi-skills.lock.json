@@ -1,9 +1,9 @@
 {
   "productRepository": "https://github.com/mvschwarz/openrig",
-  "productCommit": "6ecc7cef48739a79248f5147687ff4f6797d53f2",
+  "productCommit": "18868049393542deaaa4256051bb804014e1302f",
   "pluginPath": "packages/daemon/assets/plugins/openrig-core",
-  "pluginVersion": "0.1.43",
-  "pluginManifestSha256": "f644dffbe1f26466cc286bacc3f5bbd41cd807ed34ba51b8a58e6492a383928c",
+  "pluginVersion": "0.1.44",
+  "pluginManifestSha256": "82b01f5dfc541855f02a9b2593849da59fa441910f17144b53ff9d12183040d4",
   "piUnselectedSkills": [
     "claude-compaction-restore"
   ],
@@ -58,7 +58,7 @@
       "path": "skills/claude-compaction-restore/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/claude-compaction-restore/SKILL.md",
       "mode": "100644",
-      "sha256": "e1a6ee501ae97d6de0a8df8dae01c088953f56907e76f10089908d7a8c5691a7"
+      "sha256": "aa25672a30229685f1637000e297be3561ed584af7c517af22050d5d85b1107a"
     },
     {
       "path": "skills/claude-compaction-restore/reference/SKILL-v1.md",
@@ -208,7 +208,7 @@
       "path": "skills/openrig-user/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/openrig-user/SKILL.md",
       "mode": "100644",
-      "sha256": "ede957c6db284556940a3643bc74e9f96609c172e2e8d16fe0be655332d03869"
+      "sha256": "109d1ed73a76500dc4f6b4d9a04526dc11b441755a4db4b3c05ad3559a0fded8"
     },
     {
       "path": "skills/orienting-to-an-inherited-seat/CHANGELOG.md",
@@ -226,7 +226,7 @@
       "path": "skills/queue-handoff/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/queue-handoff/SKILL.md",
       "mode": "100644",
-      "sha256": "ca16094ab4d7cc267a8005435b21b1bd8f50f35d097d6856f938e32594488e6b"
+      "sha256": "85e10019be6c1a588df3d5cabd21816c087729a2ca2fd8ae9101ba0cece8fdb7"
     },
     {
       "path": "skills/refocusing/SKILL.md",
@@ -244,7 +244,7 @@
       "path": "skills/refocusing/scripts/trace-to-root.py",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/refocusing/scripts/trace-to-root.py",
       "mode": "100755",
-      "sha256": "e8a205a439761466d802cd9a489d273b74856c917cc87034f5595cf6fba6a538"
+      "sha256": "82ce4903b0a7669829dc1761d4c5611fe23a87af5f037e8f42cb244c41cca9c8"
     },
     {
       "path": "skills/retiring-and-inheriting-a-seat/CHANGELOG.md",
