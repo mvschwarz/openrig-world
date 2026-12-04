@@ -47,7 +47,9 @@ on first read — it shapes every turn you take in a rig.
 Use when you need to ask a quick question or give a teammate context that does not
 carry handoff semantics. **NOT for durable work.** NOT for state that must survive
 across turns. The message lands in the target's pane; there is no durable queue
-record. The CLI prints `Sent to ...` (and `Verified: yes/no` with `--verify`); read
+record. The CLI prints `Sent to ...`, or `Typed into <seat>, unconfirmed: …` when it can't confirm a
+Claude Code seat took it (and `Verified: yes/no` with `--verify`). For an unconfirmed one, look with
+`rig capture <seat>` before any resend (below); otherwise read
 the receipt and move on.
 
 Example:
@@ -1060,7 +1062,9 @@ instead of improvising. Moving a seat to another home is a different change (`--
 successor there with a handover). A Claude seat moves differently; see the next section.
 
 1. **Save each login once, in that home:** `CODEX_HOME=<home> codex login` (the person signs in), then
-   `CODEX_HOME=<home> rig auth save <name>`. `rig auth list --codex-home <home>` lists them.
+   `rig auth save <name> --codex-home <home>`. `rig auth list --codex-home <home>` lists them. On another machine, sign in
+   there, then save from here with `--host <its SSH entry> --codex-home <home>`: the login stays on that machine. A save
+   replaces a profile of the same name and says so (`replaced_profile`).
 2. **Check:** `rig provider precheck --seat <seat> --to-account <name>` shows the home, what the seat is doing, and every
    peer on that home. A refusal says what's missing, and nothing changes.
 3. **Move:** `rig provider switch --seat <seat> --to-account <name>`. It saves the home's current login as
