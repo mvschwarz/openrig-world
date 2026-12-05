@@ -1,9 +1,9 @@
 {
   "productRepository": "https://github.com/mvschwarz/openrig",
-  "productCommit": "18868049393542deaaa4256051bb804014e1302f",
+  "productCommit": "e7f19df22b2d2e1cef51f144621ecd09a7b495d5",
   "pluginPath": "packages/daemon/assets/plugins/openrig-core",
-  "pluginVersion": "0.1.44",
-  "pluginManifestSha256": "82b01f5dfc541855f02a9b2593849da59fa441910f17144b53ff9d12183040d4",
+  "pluginVersion": "0.1.47",
+  "pluginManifestSha256": "b393ecb817390b437df07c525fd43ba778b19ea361b375b89c51daa9f7583d8d",
   "piUnselectedSkills": [
     "claude-compaction-restore"
   ],
@@ -70,7 +70,7 @@
       "path": "skills/claude-compaction-restore/scripts/precompact-hook.mjs",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/claude-compaction-restore/scripts/precompact-hook.mjs",
       "mode": "100755",
-      "sha256": "8f1307038a4d1b155d4e75330bda41c2f74287d0cddf2576d576477c936b7e8e"
+      "sha256": "2d34755ace0a676a2f75463dc6359c97286b1fa592d15c12765231007fdadd10"
     },
     {
       "path": "skills/claude-compaction-restore/scripts/restore-from-jsonl.mjs",
@@ -130,7 +130,7 @@
       "path": "skills/mission-slice-sop/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/mission-slice-sop/SKILL.md",
       "mode": "100644",
-      "sha256": "f4a6da12fa1010399f88e344826c458b9f43d3fd447885c476ca3a30ef52a584"
+      "sha256": "910b554547107553ff085d32cd7218b2a01193f02c993c643dc348b7d8a8749d"
     },
     {
       "path": "skills/openrig-operating-model/SKILL.md",
@@ -208,19 +208,19 @@
       "path": "skills/openrig-user/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/openrig-user/SKILL.md",
       "mode": "100644",
-      "sha256": "109d1ed73a76500dc4f6b4d9a04526dc11b441755a4db4b3c05ad3559a0fded8"
+      "sha256": "e8a0bd587758509ff9a104004247782f5b58a09671527eaff3c7d06816233661"
     },
     {
       "path": "skills/orienting-to-an-inherited-seat/CHANGELOG.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/orienting-to-an-inherited-seat/CHANGELOG.md",
       "mode": "100644",
-      "sha256": "a91f117e88034d8bae9b723916235e858fbc151983cc7c32784f5d4ba186274a"
+      "sha256": "914ed78d05c1273824f361304489701a2026241bd60dbf160013ba798485ef1a"
     },
     {
       "path": "skills/orienting-to-an-inherited-seat/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/orienting-to-an-inherited-seat/SKILL.md",
       "mode": "100644",
-      "sha256": "278c554b3bb4c481f2928499f02442d947ffd4751d60f830610b652e24cb0468"
+      "sha256": "67bddba2a83eb6dd0d38fc11699b361ad61dde0c2031303236c1231186b8884e"
     },
     {
       "path": "skills/queue-handoff/SKILL.md",
@@ -250,13 +250,13 @@
       "path": "skills/retiring-and-inheriting-a-seat/CHANGELOG.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/retiring-and-inheriting-a-seat/CHANGELOG.md",
       "mode": "100644",
-      "sha256": "a36f949b7bcdbc10f9d2794cd9d3eeec1fbefada4cca6fe40588a0d632b7be58"
+      "sha256": "c094331b45613993bbd85eaa993551869e74a5b3d3393062dda41dd28a5cdab9"
     },
     {
       "path": "skills/retiring-and-inheriting-a-seat/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/retiring-and-inheriting-a-seat/SKILL.md",
       "mode": "100644",
-      "sha256": "3f78ba6e49ecd7828c02aefd026e9e8f480a709717c8b4ab0cef2364aec10819"
+      "sha256": "49b0af0f329b6a43f1e8751c31f89cdf8bc44f5162325beb9c652f0000384af3"
     },
     {
       "path": "skills/seat-continuity-and-handover/SKILL.md",
