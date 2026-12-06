@@ -1,6 +1,6 @@
 {
   "productRepository": "https://github.com/mvschwarz/openrig",
-  "productCommit": "e7f19df22b2d2e1cef51f144621ecd09a7b495d5",
+  "productCommit": "6e5b5072b8015eea80c81d7030a7be8551264d9f",
   "pluginPath": "packages/daemon/assets/plugins/openrig-core",
   "pluginVersion": "0.1.47",
   "pluginManifestSha256": "b393ecb817390b437df07c525fd43ba778b19ea361b375b89c51daa9f7583d8d",
