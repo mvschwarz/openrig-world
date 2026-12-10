@@ -1,9 +1,9 @@
 {
   "productRepository": "https://github.com/mvschwarz/openrig",
-  "productCommit": "6e5b5072b8015eea80c81d7030a7be8551264d9f",
+  "productCommit": "03a8ac65d7c56e5fcf029888ca736a90b2fb1e3e",
   "pluginPath": "packages/daemon/assets/plugins/openrig-core",
-  "pluginVersion": "0.1.47",
-  "pluginManifestSha256": "b393ecb817390b437df07c525fd43ba778b19ea361b375b89c51daa9f7583d8d",
+  "pluginVersion": "0.1.48",
+  "pluginManifestSha256": "1afb90b5ceb0857b0ebfed8a97b3cbec262e82ceb7d3b6af62fdcdebb6a10855",
   "piUnselectedSkills": [
     "claude-compaction-restore"
   ],
@@ -208,7 +208,7 @@
       "path": "skills/openrig-user/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/openrig-user/SKILL.md",
       "mode": "100644",
-      "sha256": "e8a0bd587758509ff9a104004247782f5b58a09671527eaff3c7d06816233661"
+      "sha256": "9d259e74b1feccab7e952e3b746192fe6b98ae27ffce89db052070080d97b3b0"
     },
     {
       "path": "skills/orienting-to-an-inherited-seat/CHANGELOG.md",
@@ -226,7 +226,7 @@
       "path": "skills/queue-handoff/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/queue-handoff/SKILL.md",
       "mode": "100644",
-      "sha256": "85e10019be6c1a588df3d5cabd21816c087729a2ca2fd8ae9101ba0cece8fdb7"
+      "sha256": "8d1f6c33b79a5eb237eb34d191fe2091da280536c4a1e051730575ae6b411848"
     },
     {
       "path": "skills/refocusing/SKILL.md",
