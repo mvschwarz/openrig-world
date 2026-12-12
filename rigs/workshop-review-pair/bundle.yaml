@@ -1,11 +1,11 @@
 # Read by OpenRig when it builds this rig into a bundle.
 #
-# GitHub-link builds carry both minimums: authored non-interruptive defaults
-# require OpenRig 0.6.6. Local-folder builds must pass --min-cli-version 0.6.6
-# and --min-daemon-version 0.6.6 to carry these minimums into the archive.
+# GitHub-link builds carry both minimums: the skill snapshots mirror OpenRig
+# 0.7.32. Local-folder builds must pass --min-cli-version 0.7.32
+# and --min-daemon-version 0.7.32 to carry these minimums into the archive.
 compatibility:
-  min_cli_version: "0.6.6"
-  min_daemon_version: "0.6.6"
+  min_cli_version: "0.7.32"
+  min_daemon_version: "0.7.32"
 
 # preconditions: what to know and do before installing, shown before install.
 # Run the commands in order in one shell, then run the install command in that
