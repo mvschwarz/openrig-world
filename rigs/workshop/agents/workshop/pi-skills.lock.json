@@ -1,9 +1,9 @@
 {
   "productRepository": "https://github.com/mvschwarz/openrig",
-  "productCommit": "1b01bc72d62156c2cab4a5a1b1490193169258fe",
+  "productCommit": "5683b34792e023060c04ff9b1e4394d1a613d954",
   "pluginPath": "packages/daemon/assets/plugins/openrig-core",
-  "pluginVersion": "0.1.49",
-  "pluginManifestSha256": "9803f2746f83241ec255957cc587b695b76bc8547ed04b9afdf6423b80d4aa0f",
+  "pluginVersion": "0.1.65",
+  "pluginManifestSha256": "3a1ffe5cd0754bc6f5835fa10bee3d0b345644361b3005a827e4ef02d51f6540",
   "piUnselectedSkills": [
     "claude-compaction-restore"
   ],
@@ -14,6 +14,7 @@
     "claude-compaction-restore",
     "delegating-work",
     "developing-openrig",
+    "digests",
     "forming-an-openrig-mental-model",
     "loading-addressable-markdown",
     "messaging-the-human",
@@ -25,6 +26,7 @@
     "queue-handoff",
     "refocusing",
     "retiring-and-inheriting-a-seat",
+    "running-a-service",
     "seat-continuity-and-handover",
     "session-compaction-and-restore",
     "software-for-agents"
@@ -52,13 +54,13 @@
       "path": "skills/applying-a-permission-policy/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/applying-a-permission-policy/SKILL.md",
       "mode": "100644",
-      "sha256": "f7bba8d50b10fc8715f40a57bf82677ca9388c6718c8a162833d9c6daf2afdca"
+      "sha256": "4851bf72e0eef93771f16935dcc5fb67ad3c4db9ff742fdb6fa961275545f0af"
     },
     {
       "path": "skills/claude-compaction-restore/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/claude-compaction-restore/SKILL.md",
       "mode": "100644",
-      "sha256": "3d6180f684b65c00bb616bec64460d82af605492a5bf2ff79ee7c31d1301383d"
+      "sha256": "7cd924191dbb931d8ed7007cbbd1058e37adf06e50efed5687ea17527ae7863e"
     },
     {
       "path": "skills/claude-compaction-restore/reference/SKILL-v1.md",
@@ -103,6 +105,42 @@
       "sha256": "fba6335a4e091adb195d90774247bf1ee0e882464bb2ebc3a5d7e77b2d354e00"
     },
     {
+      "path": "skills/digests/SKILL.md",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/digests/SKILL.md",
+      "mode": "100644",
+      "sha256": "60df8b8ecdc50e05a61d5d6930b5869fb6d0b425a5dcfde07e26c44a2eb46e5d"
+    },
+    {
+      "path": "skills/digests/scripts/code-result.mjs",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/digests/scripts/code-result.mjs",
+      "mode": "100644",
+      "sha256": "67dc84a047a73da4c04d2930960e0ad2229e988289018b8faa5bb835d68240dc"
+    },
+    {
+      "path": "skills/digests/scripts/digests.mjs",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/digests/scripts/digests.mjs",
+      "mode": "100644",
+      "sha256": "0c9eaa3925b402047753d302bf447217dfb475b6b400144dc554dd40444a3a41"
+    },
+    {
+      "path": "skills/digests/scripts/press-pieces.mjs",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/digests/scripts/press-pieces.mjs",
+      "mode": "100644",
+      "sha256": "442f2d3918642a3d2bda4f38e9c4a7de3942ed82bc2d81b0afec051ff80ea22d"
+    },
+    {
+      "path": "skills/digests/templates/front-page-quiet.html",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/digests/templates/front-page-quiet.html",
+      "mode": "100644",
+      "sha256": "996513921ba10aa5cecfb3758043bbe1ceeddc21984edad84484157b600fba8b"
+    },
+    {
+      "path": "skills/digests/templates/front-page.html",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/digests/templates/front-page.html",
+      "mode": "100644",
+      "sha256": "9748d83c090de83563438c8113f5afb5c575f8ed68e0efe3f9e4f03b29c68cf0"
+    },
+    {
       "path": "skills/forming-an-openrig-mental-model/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/forming-an-openrig-mental-model/SKILL.md",
       "mode": "100644",
@@ -118,13 +156,13 @@
       "path": "skills/loading-addressable-markdown/scripts/resolve-markdown.mjs",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/loading-addressable-markdown/scripts/resolve-markdown.mjs",
       "mode": "100755",
-      "sha256": "61a6d52c6c94fb1878361d19bdfaeb4524062fc4c483f557ab2f140e516d15f9"
+      "sha256": "bdb627681b8e1cb496e4507182a1e58ebc0e490ba66c627697904f543104024d"
     },
     {
       "path": "skills/messaging-the-human/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/messaging-the-human/SKILL.md",
       "mode": "100644",
-      "sha256": "e0e12327701f4a742f023e6c5f55228564b6222876f68aaaa5091ce47072313c"
+      "sha256": "ce13ec51de1f02cffe1dd8bcea8676c720f9364d8b9f546c024066d4ab08bfd0"
     },
     {
       "path": "skills/mission-slice-sop/SKILL.md",
@@ -202,13 +240,13 @@
       "path": "skills/openrig-skills/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/openrig-skills/SKILL.md",
       "mode": "100644",
-      "sha256": "6d7bf933ac40531f11757a31a93d26dcbda617f1b85f48a21865b3a5c5e2ddaa"
+      "sha256": "381e39816f4d61e3af31f4600201adef654acd91678fdc5abb26abb942356d35"
     },
     {
       "path": "skills/openrig-user/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/openrig-user/SKILL.md",
       "mode": "100644",
-      "sha256": "072e0ebec330d65675c243feb0ef179720b62613434dad8bb9b8f415c1f95670"
+      "sha256": "c6a56503917ae579eea2f336b47f8bc751d1b7fc1e613605805065da5c599197"
     },
     {
       "path": "skills/orienting-to-an-inherited-seat/CHANGELOG.md",
@@ -226,7 +264,7 @@
       "path": "skills/queue-handoff/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/queue-handoff/SKILL.md",
       "mode": "100644",
-      "sha256": "8d1f6c33b79a5eb237eb34d191fe2091da280536c4a1e051730575ae6b411848"
+      "sha256": "e8b221bf9dac310b3baf3d76cffc459674a3988e60f6cc72d2386ee8369bd715"
     },
     {
       "path": "skills/refocusing/SKILL.md",
@@ -256,7 +294,49 @@
       "path": "skills/retiring-and-inheriting-a-seat/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/retiring-and-inheriting-a-seat/SKILL.md",
       "mode": "100644",
-      "sha256": "abfdaafb3bf2f4d4290310e30b91defa6bf7943e0f14d2743a5982a54aa420a8"
+      "sha256": "aeb866e2e59fc2c8d8c594531a16f85022d1fc080afdbdc0e640b32da7429560"
+    },
+    {
+      "path": "skills/running-a-service/SKILL.md",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/running-a-service/SKILL.md",
+      "mode": "100644",
+      "sha256": "c891a7bfce2df4ede78036e885db066da0203eb7d2100456113d7c5d3f3b34ef"
+    },
+    {
+      "path": "skills/running-a-service/templates/POLICY.md",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/running-a-service/templates/POLICY.md",
+      "mode": "100644",
+      "sha256": "983abc63b7fe248ddca3613b0bc70f7d7e0c6bb1000794452efb1cedb6a0cb16"
+    },
+    {
+      "path": "skills/running-a-service/templates/REGISTER.md",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/running-a-service/templates/REGISTER.md",
+      "mode": "100644",
+      "sha256": "c4af9715ebe7fb1759864af8032ef0d7b03c07de9a7a3f11b6af3e44857635ba"
+    },
+    {
+      "path": "skills/running-a-service/templates/RUNBOOK.md",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/running-a-service/templates/RUNBOOK.md",
+      "mode": "100644",
+      "sha256": "072b343c10ae6a5cc9920acda2eaf4cde1b45935128fce72b9ff569f34997c73"
+    },
+    {
+      "path": "skills/running-a-service/templates/SERVICE-FRONTMATTER.md",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/running-a-service/templates/SERVICE-FRONTMATTER.md",
+      "mode": "100644",
+      "sha256": "5d951cab98963a8db712c39ad04aa175ddbbf1bf6e24e54b1c7dd847290b1861"
+    },
+    {
+      "path": "skills/running-a-service/templates/area/AREA-FRONTMATTER.md",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/running-a-service/templates/area/AREA-FRONTMATTER.md",
+      "mode": "100644",
+      "sha256": "27d61957d7608e5d0370076f53011084c334311926ab6e83ce2251e792c45d77"
+    },
+    {
+      "path": "skills/running-a-service/templates/area/RUNBOOK.md",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/running-a-service/templates/area/RUNBOOK.md",
+      "mode": "100644",
+      "sha256": "c8b0474f1c7f8dcbcd90ff09c4f8885a3bb0130fc81fb678c1e20975a2e783c5"
     },
     {
       "path": "skills/seat-continuity-and-handover/SKILL.md",
