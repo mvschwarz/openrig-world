@@ -35,7 +35,7 @@ repository's own `developing-openrig` skill.
 
 ## Before you start
 
-- OpenRig 0.6.6 or later (`rig --version`), Node 22 or 24, and tmux.
+- OpenRig 0.8.2 or later for the CLI and the daemon (`rig --version`), Node 22 or 24, and tmux.
 - The providers selected for your seats installed and logged in. The recommended
   mix needs Claude Code and Codex; a single-provider configuration needs only
   that provider. Pi limitations are in `agents/workshop/PI-SKILLS.md`.
