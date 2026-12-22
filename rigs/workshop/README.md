@@ -61,11 +61,8 @@ the named `.claude/skills/<name>` and `.agents/skills/<name>` folders out of the
 if nobody edited them; the next launch puts the current copies there. Keep a folder
 someone changed, and compare it with OpenRig's copy first.
 
-Optional: add OpenRig's public context pack, so the seats load it at start:
-
-```sh
-rig context add --git https://github.com/mvschwarz/openrig-world
-```
+In a clone of OpenRig, the seats add OpenRig's public context pack and load it
+themselves when they start. Other repositories don't use it.
 
 **If you ask Claude Code to do this setup for you,** plan to run some steps
 yourself. In OpenRig's tests on macOS, Claude Code's default auto mode declined
@@ -74,8 +71,7 @@ the `rig up` line (`[Create Unsafe Agents]`, because it starts new agents) on
 permission rule for itself (`[Self-Modification]`; add any rule yourself with
 `/permissions` or in `.claude/settings.local.json`) and `rig context add --git`
 (`[Untrusted Code Integration]`), even with an allow rule for that command. Run
-`rig context add --git` and `rig up` yourself in a terminal, from the root of
-your clone.
+`rig up` yourself in a terminal, from the root of your clone.
 
 ## Run it
 
