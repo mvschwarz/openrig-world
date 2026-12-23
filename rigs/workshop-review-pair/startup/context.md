@@ -10,9 +10,11 @@
    rig's `rig.yaml`), the rig was launched without `--cwd`. Stop and say so.
 3. Get the big picture now, as part of starting, before any task arrives and
    before anyone changes anything:
-   - In a clone of OpenRig (`ARCHITECTURE.md` and `packages/daemon/` at the
-     root from step 2), load the `developing-openrig` skill. It ships in the
-     clone and routes you to ARCHITECTURE.md, docs/as-built/arteries.md and
+   - In a clone of OpenRig, including a fork or a git worktree of it, load the
+     `developing-openrig` skill. You're in one when, at the root from step 2,
+     `packages/cli/package.json` names the package `@openrig/cli`; the name of
+     the folder or of a remote doesn't decide it. The skill ships in the clone
+     and routes you to ARCHITECTURE.md, docs/as-built/arteries.md and
      docs/as-built/test-layers.md. Pi profiles also project a pinned copy. Its
      code-map links refer to your OpenRig checkout; resolve those maps from the
      root in step 2. Then load OpenRig's public contribution context:
@@ -26,7 +28,8 @@
      Pi seat, AGENTS.md also holds OpenRig's own managed block; read the
      repository's own content there as the project's map, not that block. Note
      how it builds, tests and reviews changes, and whether it has a
-     pull-request template.
+     pull-request template. Don't load the `openrig-world` pack here, even if
+     `rig context list` shows it: it's for contributing to OpenRig itself.
 
 If you are a Codex seat and `rig` commands fail with a network or sandbox error,
 Codex's default sandbox may be blocking the local OpenRig daemon (the rig README

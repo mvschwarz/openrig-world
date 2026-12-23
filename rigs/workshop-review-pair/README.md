@@ -69,8 +69,11 @@ the named `.claude/skills/<name>` and `.agents/skills/<name>` folders out of the
 if nobody edited them; the next launch puts the current copies there. Keep a folder
 someone changed, and compare it with OpenRig's copy first.
 
-In a clone of OpenRig, the seats add OpenRig's public context pack and load it
-themselves when they start. Other repositories don't use it.
+In a clone of OpenRig, including a fork or a git worktree of it, the seats add
+OpenRig's public context pack if it's missing and load it themselves when they
+start. They identify OpenRig by its `packages/cli/package.json` naming
+`@openrig/cli`, not by a folder or remote name. Seats in other repositories
+don't load it, even once it's installed.
 
 **If you ask Claude Code to do this setup for you,** plan to run some steps
 yourself. In OpenRig's tests on macOS, Claude Code's default auto mode declined
