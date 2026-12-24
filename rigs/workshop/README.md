@@ -116,8 +116,9 @@ another name (`rig ps` lists your rigs), and the lead's session is
 `orch-lead@<rig>`. Use whichever suits you; an agent that installed the team
 for you can do the first one itself:
 
-- From any shell, read the lead's screen with `rig capture orch-lead@workshop`
-  and answer with `rig send` (below).
+- From any shell, read the lead's screen with `rig capture orch-lead@workshop`.
+- Open the lead's page in Studio, OpenRig's web page: run `rig ui open` (or go
+  to `http://127.0.0.1:7433` on this machine), then choose the lead under Agents.
 - Put a terminal on the lead with `tmux attach -t orch-lead@workshop`. From
   inside tmux, use `tmux switch-client -t orch-lead@workshop`. Press Ctrl-b,
   then d, to leave it running. `rig ps --nodes --rig workshop --json --fields canonicalSessionName,tmuxAttachCommand`
@@ -128,12 +129,9 @@ for you can do the first one itself:
   it's installed, otherwise tmux; versions before 0.6.7 have no `--window`).
   Without a desktop, such as over SSH, use the `tmux attach` commands above.
 
-A message from your own terminal arrives marked as from an unsigned sender;
-start it with your name if you want the lead to know who sent it:
-
-```sh
-rig send orch-lead@workshop "Please take issue #<number>: <one line on what you want>"
-```
+**Give the lead its goal where it can answer you:** on its page in Studio, or by
+typing in its terminal. A `rig send` from a shell also reaches the lead, but it
+arrives unsigned, with no way back to you, so the lead can't answer it.
 
 At first start the lead also publishes the team's roster, `<workspace.root>/rosters/workshop.json`
 (named after the rig), if there isn't one yet. Need expertise your team lacks? `rig roster find <topic>` lists who to ask and why.
