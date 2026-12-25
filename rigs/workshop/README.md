@@ -28,6 +28,10 @@ repository's own `developing-openrig` skill.
 ## Before you start
 
 - OpenRig 0.8.2 or later for the CLI and the daemon (`rig --version`), Node 22 or 24, and tmux.
+- Enough memory for four seats working at once. In OpenRig's tests, four seats
+  building on a machine with 2.5 GB ran out of memory twice, and the operating
+  system stopped OpenRig's daemon to free some (`rig daemon start` brought it
+  back with every seat kept). 2.5 GB wasn't enough; give the team more.
 - The providers selected for your seats installed and logged in. The recommended
   mix needs Claude Code and Codex; a single-provider configuration needs only
   that provider. Pi limitations are in `agents/workshop/PI-SKILLS.md`.
@@ -37,11 +41,12 @@ repository's own `developing-openrig` skill.
   open pull requests, with push credentials configured on this machine.
 
 Keep OpenRig's files out of your commits. OpenRig writes instruction files,
-settings and helper scripts into your clone, and in an OpenRig clone the QA
-seat's `npm run gate` writes `gate-lane-verdict.json`. From the root of your clone:
+settings, helper scripts and a copy of its plugin into your clone, and in an
+OpenRig clone the QA seat's `npm run gate` writes `gate-lane-verdict.json`.
+From the root of your clone:
 
 ```sh
-printf '%s\n' CLAUDE.local.md AGENTS.md /.openrig/ .claude/settings.local.json gate-lane-verdict.json >> .git/info/exclude
+printf '%s\n' CLAUDE.local.md AGENTS.md /.openrig/ .claude/settings.local.json .claude/plugins/openrig-core/ .codex/plugins/openrig-core/ gate-lane-verdict.json >> .git/info/exclude
 ```
 
 This file is local to your clone and is never committed. It applies to the
@@ -52,14 +57,18 @@ repository already tracks: if yours tracks `AGENTS.md` or `CLAUDE.local.md`,
 OpenRig's block shows up as a change to it, and the seats keep that file out of
 their commits.
 
-**If this project ran Workshop before,** its `.claude/skills/` and `.agents/skills/`
-may still hold the copies of OpenRig's skills that earlier versions of Workshop put
-there. The seats now get those skills from OpenRig's plugin, but OpenRig won't replace a
-folder it didn't record as its own: it keeps the old copy and warns `plugin_skill_kept` at
-launch. Before the first launch, or when that warning names one of OpenRig's skills, move
-the named `.claude/skills/<name>` and `.agents/skills/<name>` folders out of the project
-if nobody edited them; the next launch puts the current copies there. Keep a folder
-someone changed, and compare it with OpenRig's copy first.
+**If this project ran Workshop before,** its `.claude/skills/` may still hold
+copies of OpenRig's skills that an earlier Workshop put there. Claude Code seats
+now get those skills from OpenRig's plugin. At launch, a Claude Code seat removes
+the copies an earlier Workshop recorded for that seat alone (in
+`.openrig/skill-loadouts/claude-code.json`) if nobody changed them, and says
+`legacy_project_skills_removed`. While other seats still share them, it keeps
+them and says `legacy_project_skills_kept` with the reason. A copy someone
+changed stays. A copy with no record stays too, with no notice, and every
+Claude Code seat then lists it beside the plugin's own `openrig-core:<name>`.
+Before the first launch, move such a `.claude/skills/<name>` folder out of the
+project if nobody edited it. Keep a folder someone changed, and compare it with
+OpenRig's copy first.
 
 In a clone of OpenRig, including a fork or a git worktree of it, the seats add
 OpenRig's public context pack if it's missing and load it themselves when they
@@ -107,8 +116,9 @@ another name (`rig ps` lists your rigs), and the lead's session is
 `orch-lead@<rig>`. Use whichever suits you; an agent that installed the team
 for you can do the first one itself:
 
-- From any shell, read the lead's screen with `rig capture orch-lead@workshop`
-  and answer with `rig send` (below).
+- From any shell, read the lead's screen with `rig capture orch-lead@workshop`.
+- Open the lead's page in Studio, OpenRig's web page: run `rig ui open` (or go
+  to `http://127.0.0.1:7433` on this machine), then choose the lead under Agents.
 - Put a terminal on the lead with `tmux attach -t orch-lead@workshop`. From
   inside tmux, use `tmux switch-client -t orch-lead@workshop`. Press Ctrl-b,
   then d, to leave it running. `rig ps --nodes --rig workshop --json --fields canonicalSessionName,tmuxAttachCommand`
@@ -119,12 +129,9 @@ for you can do the first one itself:
   it's installed, otherwise tmux; versions before 0.6.7 have no `--window`).
   Without a desktop, such as over SSH, use the `tmux attach` commands above.
 
-A message from your own terminal arrives marked as from an unsigned sender;
-start it with your name if you want the lead to know who sent it:
-
-```sh
-rig send orch-lead@workshop "Please take issue #<number>: <one line on what you want>"
-```
+**Give the lead its goal where it can answer you:** on its page in Studio, or by
+typing in its terminal. A `rig send` from a shell also reaches the lead, but it
+arrives unsigned, with no way back to you, so the lead can't answer it.
 
 At first start the lead also publishes the team's roster, `<workspace.root>/rosters/workshop.json`
 (named after the rig), if there isn't one yet. Need expertise your team lacks? `rig roster find <topic>` lists who to ask and why.
