@@ -26,6 +26,13 @@ docs/as-built/test-layers.md:
 - `packages/ui`: `npm run test:ui`. The web UI is in maintenance mode, so the
   suite is advisory.
 
+On a small machine, run a long suite in parts, not as one background command:
+one package at a time, or in shards (for vitest, `--shard=1/4` through
+`--shard=4/4`). Claude Code stops a background command when the machine runs
+low on memory, and in an OpenRig clone a whole `npm test` can take hours there.
+A run that was stopped is not finished: report it as not run, never as passed
+or failed.
+
 Test the exact commit, in a tree nobody is editing, preferably your own worktree
 under `.worktrees/` with its own dependency install. Exercise what a user would
 see where you can, such as the command, the page or the endpoint (the rig's
