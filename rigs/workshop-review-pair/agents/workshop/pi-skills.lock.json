@@ -1,9 +1,9 @@
 {
   "productRepository": "https://github.com/mvschwarz/openrig",
-  "productCommit": "4df4f2847178de426f992c83d043860e009409bb",
+  "productCommit": "e27e2947300915778ec1497f12e6a511d605b474",
   "pluginPath": "packages/daemon/assets/plugins/openrig-core",
-  "pluginVersion": "0.1.65",
-  "pluginManifestSha256": "3a1ffe5cd0754bc6f5835fa10bee3d0b345644361b3005a827e4ef02d51f6540",
+  "pluginVersion": "0.1.66",
+  "pluginManifestSha256": "f1c639241b29350e08ea64d881c9f69cc28d8fc0b5e288b799df56f739381817",
   "piUnselectedSkills": [
     "claude-compaction-restore"
   ],
@@ -12,6 +12,7 @@
     "agent-operated-workflows",
     "applying-a-permission-policy",
     "claude-compaction-restore",
+    "decisions",
     "delegating-work",
     "developing-openrig",
     "digests",
@@ -60,7 +61,7 @@
       "path": "skills/claude-compaction-restore/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/claude-compaction-restore/SKILL.md",
       "mode": "100644",
-      "sha256": "7cd924191dbb931d8ed7007cbbd1058e37adf06e50efed5687ea17527ae7863e"
+      "sha256": "1be92266d5d2f5444828892dd7a35d83e990c961f323b6bbdb5b3d5726124112"
     },
     {
       "path": "skills/claude-compaction-restore/reference/SKILL-v1.md",
@@ -93,6 +94,18 @@
       "sha256": "10a5a7e5e052f3aa000a4209f386dc4eb90a3c2bba449ca685f124714f59e47a"
     },
     {
+      "path": "skills/decisions/SKILL.md",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/decisions/SKILL.md",
+      "mode": "100644",
+      "sha256": "bb40062a83a04b5228d5dd3b0f2448bea0b3ab47fdbccf9a94870b5c68e99ee4"
+    },
+    {
+      "path": "skills/decisions/scripts/decisions.mjs",
+      "source": "packages/daemon/assets/plugins/openrig-core/skills/decisions/scripts/decisions.mjs",
+      "mode": "100644",
+      "sha256": "ea43e22ff3127dfe8c219b96aa16aef949887f0f2df66b940091526dae418934"
+    },
+    {
       "path": "skills/delegating-work/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/delegating-work/SKILL.md",
       "mode": "100644",
@@ -108,25 +121,26 @@
       "path": "skills/digests/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/digests/SKILL.md",
       "mode": "100644",
-      "sha256": "60df8b8ecdc50e05a61d5d6930b5869fb6d0b425a5dcfde07e26c44a2eb46e5d"
+      "sha256": "e2ddc14d310e272ca015494eedb5ba39d48c35d2c145189300e0f3fa18039be8",
+      "sourceSha256": "ba7675101932a0adc2c344f6407be70dd7225567b102c82cc0b2d98de26b39ce"
     },
     {
       "path": "skills/digests/scripts/code-result.mjs",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/digests/scripts/code-result.mjs",
       "mode": "100644",
-      "sha256": "67dc84a047a73da4c04d2930960e0ad2229e988289018b8faa5bb835d68240dc"
+      "sha256": "18e73d05976ae0c3692b85ddeb6c42d2b110d41d597d29a91bb031e5196f3eae"
     },
     {
       "path": "skills/digests/scripts/digests.mjs",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/digests/scripts/digests.mjs",
       "mode": "100644",
-      "sha256": "0c9eaa3925b402047753d302bf447217dfb475b6b400144dc554dd40444a3a41"
+      "sha256": "02a6db8427b9611e5dc9cea695fc7bc60e21b12a0818fe48908f86b5625cc90a"
     },
     {
       "path": "skills/digests/scripts/press-pieces.mjs",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/digests/scripts/press-pieces.mjs",
       "mode": "100644",
-      "sha256": "442f2d3918642a3d2bda4f38e9c4a7de3942ed82bc2d81b0afec051ff80ea22d"
+      "sha256": "d017738962caa0f7b4b43df0d5351c779d062b3114210014821e1013338382e4"
     },
     {
       "path": "skills/digests/templates/front-page-quiet.html",
@@ -240,7 +254,7 @@
       "path": "skills/openrig-skills/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/openrig-skills/SKILL.md",
       "mode": "100644",
-      "sha256": "381e39816f4d61e3af31f4600201adef654acd91678fdc5abb26abb942356d35"
+      "sha256": "366afd7e792a965b62f7441eacb3d9828d4783a8d88c3c4773e74a630170dc6a"
     },
     {
       "path": "skills/openrig-user/SKILL.md",
@@ -264,13 +278,13 @@
       "path": "skills/queue-handoff/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/queue-handoff/SKILL.md",
       "mode": "100644",
-      "sha256": "e8b221bf9dac310b3baf3d76cffc459674a3988e60f6cc72d2386ee8369bd715"
+      "sha256": "cbd4ca5682de7072224ab3599d7bc7d38391ffb39c76da5628df4811300f769c"
     },
     {
       "path": "skills/refocusing/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/refocusing/SKILL.md",
       "mode": "100644",
-      "sha256": "18865d3289f4ed6a1cab0998e8c2c297d593eaf58a6c28bd9f54c7efade99087"
+      "sha256": "c10e2ed305919073931dfcde1578ed56e221409053108b8b3c2db79f88e7be60"
     },
     {
       "path": "skills/refocusing/references/refocus.md",
@@ -300,7 +314,8 @@
       "path": "skills/running-a-service/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/running-a-service/SKILL.md",
       "mode": "100644",
-      "sha256": "c891a7bfce2df4ede78036e885db066da0203eb7d2100456113d7c5d3f3b34ef"
+      "sha256": "fa62044755b8887845dd2e57809f88e118067325ae3aca6106a6ed2735f5d59b",
+      "sourceSha256": "365273fa652aa8cbafdf917eed2fa5d5509c73ddb938ff19c649cb3caedd3c11"
     },
     {
       "path": "skills/running-a-service/templates/POLICY.md",
@@ -366,7 +381,7 @@
       "path": "skills/session-compaction-and-restore/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/session-compaction-and-restore/SKILL.md",
       "mode": "100644",
-      "sha256": "8d1eba64ad1ee8a42827b4b8c0ba7cf297865f4bd65bb21586e125ef9d96ec9c"
+      "sha256": "6f0374e40b4dbbf0ef3202f60f9458bae648cf99a7dcfc05a4491d4ae39a542e"
     },
     {
       "path": "skills/software-for-agents/SKILL.md",

@@ -16,6 +16,34 @@ PLUGIN = "packages/daemon/assets/plugins/openrig-core"
 PI_UNSELECTED = ["claude-compaction-restore"]
 # The rig's own skills (not generated); each must also be declared under resources.skills.
 BUNDLE_SKILLS = "bundle-skills"
+# Notes for the OpenRig versions these bundles still support (bundle.yaml's minimum, 0.8.2) where the pinned text names a
+# Studio feature that first ships later. Each is (generated file, the one line of the pinned text the note goes under, the
+# note's lines). That line must appear exactly once, or the generator stops so the note is read again against the new text.
+# Remove a note once the bundles' minimum is the version its feature first ships in.
+VERSION_NOTES = [
+    ("skills/digests/SKILL.md", "    in Studio, read from the checkout here;", [
+        "    - Studio's change page first ships in OpenRig 0.8.5 (`rig --version` says which one you run). On 0.8.2 to 0.8.4 this link",
+        "      opens nothing, so link the change's pull request or compare page (`https://…`) or the delivery's Work item instead. In a",
+        "      post, `write` turns a change's mention into this link, so on those versions first set that link's `target` in the draft",
+        "      to the `https://` address or `/work/item/<id>`;",
+    ]),
+    ("skills/digests/SKILL.md",
+     "the tests flags from the run you did at that revision (the counts, never the output); leave them out only when no tests ran.", [
+        "",
+        "Studio's change page, with the tests you recorded, first ships in OpenRig 0.8.5 (`rig --version` says which one you run). On",
+        "0.8.2 to 0.8.4 give the tests flags all the same: the manifest keeps them, `rig queue artifact <your delivery row>` prints it",
+        "(the commits, the files and the tests), and `git diff <base> <revision>` in the checkout shows the lines. The closing note the",
+        "script writes links to the change page, which opens nothing there, so pass your own note as well:",
+        "`--note \"Delivered <repo> <revision> (<its pull request's https:// address>); tests <n> passed, <n> failed.\"`",
+    ]),
+    ("skills/running-a-service/SKILL.md", "the reminder still shows as due.", [
+        "",
+        "The schedule on the service's page first ships in OpenRig 0.8.5 (`rig --version` says which one you run). On 0.8.2 to 0.8.4",
+        "Work doesn't show a schedule, so say where it lives instead: \"It runs at 9:00 <zone> on weekdays; that schedule is in the",
+        "service's runbook and its reminder, not in Work.\" `rig watchdog show <id>` gives a duty's reminder: its state, how often it",
+        "comes and when it last came. Write the id on the duty's line all the same: the page shows its clock from 0.8.5 on.",
+    ]),
+]
 
 
 def generate(source, revision, check):
@@ -59,9 +87,19 @@ def generate(source, revision, check):
             raise ValueError("Expected a regular source file: " + inputs[dest])
         modes[dest] = mode
     skills.add("developing-openrig")
-    contents = {dest: git("show", revision + ":" + path) for dest, path in inputs.items()}
+    sources = {dest: git("show", revision + ":" + path) for dest, path in inputs.items()}
+    contents = dict(sources)
+    for dest, after, note in VERSION_NOTES:
+        lines = contents[dest].decode().split("\n") if dest in contents else []
+        if lines.count(after) != 1:
+            raise ValueError("A version note's line isn't in the pinned text exactly once; read the note again: "
+                             + dest + ": " + after)
+        at = lines.index(after) + 1
+        contents[dest] = "\n".join(lines[:at] + note + lines[at:]).encode()
+    # A noted file's sha256 is the file written here; sourceSha256 is the pinned source's.
     records = [{"path": dest, "source": inputs[dest], "mode": modes[dest],
-                "sha256": hashlib.sha256(contents[dest]).hexdigest()}
+                "sha256": hashlib.sha256(contents[dest]).hexdigest(),
+                **({"sourceSha256": hashlib.sha256(sources[dest]).hexdigest()} if contents[dest] != sources[dest] else {})}
                for dest in sorted(contents)]
     lock = {"productRepository": "https://github.com/mvschwarz/openrig",
             "productCommit": revision, "pluginPath": PLUGIN,
