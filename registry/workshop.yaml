@@ -7,15 +7,15 @@ summary: "A four-agent software team for your repository: a lead and a reviewer 
 source:
   repository: https://github.com/mvschwarz/openrig-world
   folder: rigs/workshop
-  resolvedCommit: e834346c328db9ed5418ae12250aadbce659b526
-  requestedRef: e834346c328db9ed5418ae12250aadbce659b526
+  resolvedCommit: 1b875e03e349b522b588b4fccb1a74276583c55a
+  requestedRef: 1b875e03e349b522b588b4fccb1a74276583c55a
 configurations:
   - id: dev.build=claude-code,dev.qa=claude-code,dev.review=codex,orch.lead=codex
     alias: recommended
     recommended: true
     packageDigest:
       algorithm: sha256
-      value: b32c46438b79d7778e55ace75c8d57a0d2fb6669d33ee9eab3f10de7e3b827c0
+      value: d29726b61367ee6f78dbc002acdef271fd80e45a9f0e885b534fcf71a0068bdf
       coverage: openrig.package-digest/v1
     assembler:
       openrigVersion: 0.6.6
@@ -24,7 +24,7 @@ configurations:
     alias: all-claude
     packageDigest:
       algorithm: sha256
-      value: 252b12e76987d0f4d139c6fc4b9bc40542558364477a231f6f89d9b14efe341c
+      value: c883e5c63ca0dd5da054ff5d7b4f6c671bea3815c0030a4c45dfaf1ad6243df3
       coverage: openrig.package-digest/v1
     assembler:
       openrigVersion: 0.6.6
@@ -33,7 +33,7 @@ configurations:
     alias: all-codex
     packageDigest:
       algorithm: sha256
-      value: 1554bb7af6493dc9b24207258d14d0049f30e741c5d4ae7807510976db8dcd3b
+      value: 3f31ce6898f0fec2a64a065f22ab6ecc2b734371ca18d17a39c5213d483aa57f
       coverage: openrig.package-digest/v1
     assembler:
       openrigVersion: 0.6.6
@@ -42,7 +42,7 @@ configurations:
     alias: all-pi
     packageDigest:
       algorithm: sha256
-      value: 6a8b15c9670037535fd7319b9016a6556612cbc0b1e37781b66facdd37bc0ad5
+      value: 4d219030843dd6d2ebd6fd7109555554d3ef39c36a9fe45e51f418113207c8cf
       coverage: openrig.package-digest/v1
     assembler:
       openrigVersion: 0.6.6
