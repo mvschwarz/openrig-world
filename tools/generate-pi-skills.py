@@ -17,7 +17,7 @@ PI_UNSELECTED = ["claude-compaction-restore"]
 # The rig's own skills (not generated); each must also be declared under resources.skills.
 BUNDLE_SKILLS = "bundle-skills"
 # Notes for the OpenRig versions these bundles still support (bundle.yaml's minimum, 0.8.2) where the pinned text names a
-# Studio feature that first ships later. Each is (generated file, the one line of the pinned text the note goes under, the
+# Studio or daemon feature that first ships later. Each is (generated file, the one line of the pinned text the note goes under, the
 # note's lines). That line must appear exactly once, or the generator stops so the note is read again against the new text.
 # Remove a note once the bundles' minimum is the version its feature first ships in.
 VERSION_NOTES = [
@@ -42,6 +42,13 @@ VERSION_NOTES = [
         "Work doesn't show a schedule, so say where it lives instead: \"It runs at 9:00 <zone> on weekdays; that schedule is in the",
         "service's runbook and its reminder, not in Work.\" `rig watchdog show <id>` gives a duty's reminder: its state, how often it",
         "comes and when it last came. Write the id on the duty's line all the same: the page shows its clock from 0.8.5 on.",
+    ]),
+    ("skills/messaging-the-human/SKILL.md", "the same way before you build on it.", [
+        "",
+        "The reply for each step marked done first ships in OpenRig 0.8.6, in the daemon (`rig --version` says which one you run, once",
+        "the daemon has been restarted since the last upgrade). On 0.8.2 to 0.8.5 a step marked done is still recorded on the decision,",
+        "which stays open for the rest, but no `human-answer-progress` reply comes: you hear when the last step is answered. To see",
+        "the steps done so far, read the decision's `humanAnswers` with `rig queue show <decision-id> --full --json`.",
     ]),
 ]
 

@@ -1,9 +1,9 @@
 {
   "productRepository": "https://github.com/mvschwarz/openrig",
-  "productCommit": "e27e2947300915778ec1497f12e6a511d605b474",
+  "productCommit": "93092072d923c2946c4e75f6c83112696cbab7e4",
   "pluginPath": "packages/daemon/assets/plugins/openrig-core",
-  "pluginVersion": "0.1.66",
-  "pluginManifestSha256": "f1c639241b29350e08ea64d881c9f69cc28d8fc0b5e288b799df56f739381817",
+  "pluginVersion": "0.1.67",
+  "pluginManifestSha256": "6cab3e4b3d02b4523e06beae32badd111da5f6b1050fbe6677fece84d4076161",
   "piUnselectedSkills": [
     "claude-compaction-restore"
   ],
@@ -176,7 +176,8 @@
       "path": "skills/messaging-the-human/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/messaging-the-human/SKILL.md",
       "mode": "100644",
-      "sha256": "ce13ec51de1f02cffe1dd8bcea8676c720f9364d8b9f546c024066d4ab08bfd0"
+      "sha256": "a486255bb50bd6dcd52b597e109e42dfec23d02a0f7cdfbc2e340147363732f4",
+      "sourceSha256": "30eefc0f87c569ba982250334b241673c84202664cefc810d76d284806f81d5e"
     },
     {
       "path": "skills/mission-slice-sop/SKILL.md",
