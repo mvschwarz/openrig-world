@@ -211,6 +211,25 @@ answer was already recorded, that final answer set stays intact and the typed
 reply remains in its correlated reply row. Keep the brief complete: the questions
 add buttons, they do not replace the explanation.
 
+Work the person does in **steps** (connect the drive, copy the files, check the
+backup) goes in one decision with one question per step, each with options
+`[{"id": "done", "label": "Done"}, {"id": "not-yet", "label": "Not yet"}]`.
+In Studio's Needs you they can choose Done on one step and press Decide, and the
+card stays open for the rest instead of all or nothing. Each step marked done while others
+are open sends you a reply tagged `human-answer-progress`
+("<person> marked "<step>" done: 2 of 3 done, 1 to go."), which wakes you and
+leaves the decision open; the last step's answer is the ordinary full reply.
+Offer an option with id `done` only on a step: any question offering one counts
+as a step. A step changed back to Not yet before the last one isn't announced.
+A person may also answer the whole card in their own words, such as that it's
+already done: check that the work really is done, then carry on, and tell them if it isn't. Check a ticked step
+the same way before you build on it.
+
+The reply for each step marked done first ships in OpenRig 0.8.6, in the daemon (`rig --version` says which one you run, once
+the daemon has been restarted since the last upgrade). On 0.8.2 to 0.8.5 a step marked done is still recorded on the decision,
+which stays open for the rest, but no `human-answer-progress` reply comes: you hear when the last step is answered. To see
+the steps done so far, read the decision's `humanAnswers` with `rig queue show <decision-id> --full --json`.
+
 If an existing agent-owned row must wait for a **decision**, block it on the **new live qitem ID**
 (`rig queue block <work-id> --on <human-qitem-id> ...`), not on the human address.
 Completion of the human qitem resumes its dependants. Blocking on the human as
