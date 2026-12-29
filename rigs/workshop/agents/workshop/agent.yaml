@@ -21,6 +21,7 @@ resources:
     - { id: agent-operated-workflows, path: skills/agent-operated-workflows }
     - { id: applying-a-permission-policy, path: skills/applying-a-permission-policy }
     - { id: claude-compaction-restore, path: skills/claude-compaction-restore }
+    - { id: decisions, path: skills/decisions }
     - { id: delegating-work, path: skills/delegating-work }
     - { id: developing-openrig, path: skills/developing-openrig }
     - { id: digests, path: skills/digests }
@@ -126,7 +127,7 @@ profiles:
       runtime: pi
     uses:
       # BEGIN GENERATED PI SELECTION
-      skills: &pi-skills [agent-operated-software, agent-operated-workflows, applying-a-permission-policy, delegating-work, developing-openrig, digests, forming-an-openrig-mental-model, loading-addressable-markdown, messaging-the-human, mission-slice-sop, openrig-operating-model, openrig-skills, openrig-user, orienting-to-an-inherited-seat, ponytail, queue-handoff, refocusing, retiring-and-inheriting-a-seat, running-a-service, seat-continuity-and-handover, session-compaction-and-restore, software-for-agents, using-the-tui-together]
+      skills: &pi-skills [agent-operated-software, agent-operated-workflows, applying-a-permission-policy, decisions, delegating-work, developing-openrig, digests, forming-an-openrig-mental-model, loading-addressable-markdown, messaging-the-human, mission-slice-sop, openrig-operating-model, openrig-skills, openrig-user, orienting-to-an-inherited-seat, ponytail, queue-handoff, refocusing, retiring-and-inheriting-a-seat, running-a-service, seat-continuity-and-handover, session-compaction-and-restore, software-for-agents, using-the-tui-together]
       # END GENERATED PI SELECTION
     startup:
       files:
