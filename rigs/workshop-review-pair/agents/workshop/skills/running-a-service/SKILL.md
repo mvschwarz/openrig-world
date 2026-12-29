@@ -153,7 +153,7 @@ whose line doesn't name its reminder shows no clock. Write the id on the duty's 
 Work shows when the next reminder comes, which is when the run is due; the weekday skip lives in the runbook, so on a weekend
 the reminder still shows as due.
 
-The schedule on the service's page first ships in OpenRig 0.8.5 (`rig --version` says which one you run). On 0.8.2 to 0.8.4
+The schedule on the service's page first ships in OpenRig 0.8.5, in the daemon that serves Studio (`rig --version` says which one you run, once the daemon has been restarted since the last upgrade). On 0.8.2 to 0.8.4
 Work doesn't show a schedule, so say where it lives instead: "It runs at 9:00 <zone> on weekdays; that schedule is in the
 service's runbook and its reminder, not in Work." `rig watchdog show <id>` gives a duty's reminder: its state, how often it
 comes and when it last came. Write the id on the duty's line all the same: the page shows its clock from 0.8.5 on.

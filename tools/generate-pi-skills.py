@@ -22,7 +22,7 @@ BUNDLE_SKILLS = "bundle-skills"
 # Remove a note once the bundles' minimum is the version its feature first ships in.
 VERSION_NOTES = [
     ("skills/digests/SKILL.md", "    in Studio, read from the checkout here;", [
-        "    - Studio's change page first ships in OpenRig 0.8.5 (`rig --version` says which one you run). On 0.8.2 to 0.8.4 this link",
+        "    - Studio's change page first ships in OpenRig 0.8.5, in the daemon that serves Studio (`rig --version` says which one you run, once the daemon has been restarted since the last upgrade). On 0.8.2 to 0.8.4 this link",
         "      opens nothing, so link the change's pull request or compare page (`https://…`) or the delivery's Work item instead. In a",
         "      post, `write` turns a change's mention into this link, so on those versions first set that link's `target` in the draft",
         "      to the `https://` address or `/work/item/<id>`;",
@@ -30,7 +30,7 @@ VERSION_NOTES = [
     ("skills/digests/SKILL.md",
      "the tests flags from the run you did at that revision (the counts, never the output); leave them out only when no tests ran.", [
         "",
-        "Studio's change page, with the tests you recorded, first ships in OpenRig 0.8.5 (`rig --version` says which one you run). On",
+        "Studio's change page, with the tests you recorded, first ships in OpenRig 0.8.5, in the daemon that serves Studio (`rig --version` says which one you run, once the daemon has been restarted since the last upgrade). On",
         "0.8.2 to 0.8.4 give the tests flags all the same: the manifest keeps them, `rig queue artifact <your delivery row>` prints it",
         "(the commits, the files and the tests), and `git diff <base> <revision>` in the checkout shows the lines. The closing note the",
         "script writes links to the change page, which opens nothing there, so pass your own note as well:",
@@ -38,7 +38,7 @@ VERSION_NOTES = [
     ]),
     ("skills/running-a-service/SKILL.md", "the reminder still shows as due.", [
         "",
-        "The schedule on the service's page first ships in OpenRig 0.8.5 (`rig --version` says which one you run). On 0.8.2 to 0.8.4",
+        "The schedule on the service's page first ships in OpenRig 0.8.5, in the daemon that serves Studio (`rig --version` says which one you run, once the daemon has been restarted since the last upgrade). On 0.8.2 to 0.8.4",
         "Work doesn't show a schedule, so say where it lives instead: \"It runs at 9:00 <zone> on weekdays; that schedule is in the",
         "service's runbook and its reminder, not in Work.\" `rig watchdog show <id>` gives a duty's reminder: its state, how often it",
         "comes and when it last came. Write the id on the duty's line all the same: the page shows its clock from 0.8.5 on.",

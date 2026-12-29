@@ -195,7 +195,7 @@ At most 12 stories and 30 briefs.
     so it opens in Studio; only a preview Studio doesn't serve is an `https://` link;
   - a change: `/work/change/<repo>@<base>..<revision>`, the same repo and commits as its code result (add `#tests` for its tests). It opens
     in Studio, read from the checkout here;
-    - Studio's change page first ships in OpenRig 0.8.5 (`rig --version` says which one you run). On 0.8.2 to 0.8.4 this link
+    - Studio's change page first ships in OpenRig 0.8.5, in the daemon that serves Studio (`rig --version` says which one you run, once the daemon has been restarted since the last upgrade). On 0.8.2 to 0.8.4 this link
       opens nothing, so link the change's pull request or compare page (`https://…`) or the delivery's Work item instead. In a
       post, `write` turns a change's mention into this link, so on those versions first set that link's `target` in the draft
       to the `https://` address or `/work/item/<id>`;
@@ -230,7 +230,7 @@ It writes the manifest where the daemon can read it, closes the row with it, and
 links that change, and it opens in Studio: the files and lines it changed, read from the checkout, with the tests you recorded. Give
 the tests flags from the run you did at that revision (the counts, never the output); leave them out only when no tests ran.
 
-Studio's change page, with the tests you recorded, first ships in OpenRig 0.8.5 (`rig --version` says which one you run). On
+Studio's change page, with the tests you recorded, first ships in OpenRig 0.8.5, in the daemon that serves Studio (`rig --version` says which one you run, once the daemon has been restarted since the last upgrade). On
 0.8.2 to 0.8.4 give the tests flags all the same: the manifest keeps them, `rig queue artifact <your delivery row>` prints it
 (the commits, the files and the tests), and `git diff <base> <revision>` in the checkout shows the lines. The closing note the
 script writes links to the change page, which opens nothing there, so pass your own note as well:

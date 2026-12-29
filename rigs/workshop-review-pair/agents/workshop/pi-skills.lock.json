@@ -121,7 +121,7 @@
       "path": "skills/digests/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/digests/SKILL.md",
       "mode": "100644",
-      "sha256": "e2ddc14d310e272ca015494eedb5ba39d48c35d2c145189300e0f3fa18039be8",
+      "sha256": "740474951f6c0ddd1f6592191b2014996eb630f0cfa8383cb6e4e6fff307508e",
       "sourceSha256": "ba7675101932a0adc2c344f6407be70dd7225567b102c82cc0b2d98de26b39ce"
     },
     {
@@ -314,7 +314,7 @@
       "path": "skills/running-a-service/SKILL.md",
       "source": "packages/daemon/assets/plugins/openrig-core/skills/running-a-service/SKILL.md",
       "mode": "100644",
-      "sha256": "fa62044755b8887845dd2e57809f88e118067325ae3aca6106a6ed2735f5d59b",
+      "sha256": "90c1aeb043f22e94ad426eba5805bc45ba97dd8a18a7dcae9fef18944739fcf0",
       "sourceSha256": "365273fa652aa8cbafdf917eed2fa5d5509c73ddb938ff19c649cb3caedd3c11"
     },
     {

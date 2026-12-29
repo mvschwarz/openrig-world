@@ -27,7 +27,7 @@ repository's own `developing-openrig` skill.
 
 ## Before you start
 
-- OpenRig 0.8.2 or later for the CLI and the daemon (`rig --version`), Node 22 or 24, and tmux.
+- OpenRig 0.8.2 or later for the CLI and the daemon (`rig --version` shows the installed version; the daemon runs it once it has been restarted since the last upgrade), Node 22 or 24, and tmux.
 - Enough memory for four seats working at once. In OpenRig's tests, four seats
   building on a machine with 2.5 GB ran out of memory twice, and the operating
   system stopped OpenRig's daemon to free some (`rig daemon start` brought it
