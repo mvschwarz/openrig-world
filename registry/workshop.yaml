@@ -7,8 +7,8 @@ summary: "A four-agent software team for your repository: a lead and a reviewer 
 source:
   repository: https://github.com/mvschwarz/openrig-world
   folder: rigs/workshop
-  resolvedCommit: b378a5a7c51c654b551463a423e858f5e90cd563
-  requestedRef: b378a5a7c51c654b551463a423e858f5e90cd563
+  resolvedCommit: 1b875e03e349b522b588b4fccb1a74276583c55a
+  requestedRef: 1b875e03e349b522b588b4fccb1a74276583c55a
 configurations:
   - id: dev.build=claude-code,dev.qa=claude-code,dev.review=codex,orch.lead=codex
     alias: recommended
