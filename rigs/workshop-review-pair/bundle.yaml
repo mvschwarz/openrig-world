@@ -1,7 +1,7 @@
 # Read by OpenRig when it builds this rig into a bundle.
 #
 # GitHub-link builds carry both minimums. The skill snapshots come from OpenRig
-# 0.8.6 and note the Studio and daemon features that 0.8.2 to 0.8.5 don't have (see
+# 0.8.7 and note the Studio, daemon and CLI features that 0.8.2 to 0.8.6 don't have (see
 # agents/workshop/PI-SKILLS.md). Local-folder builds must pass --min-cli-version 0.8.2
 # and --min-daemon-version 0.8.2 to carry these minimums into the archive.
 compatibility:
