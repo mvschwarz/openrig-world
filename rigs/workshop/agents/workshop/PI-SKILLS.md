@@ -54,8 +54,8 @@ tree. It does not run donor code, fetch repositories or install dependencies.
 source. Edit the canonical source and regenerate rather than editing `skills/`.
 
 The bundles support OpenRig versions older than the release the snapshots come
-from (the minimum is in `bundle.yaml`). Where the snapshot text names a Studio
-or daemon feature that first ships in a later release than the minimum, the generator adds
+from (the minimum is in `bundle.yaml`). Where the snapshot text names a Studio,
+daemon or CLI feature that first ships in a later release than the minimum, the generator adds
 a short note under that line saying which release has it and what to use before
 it. The notes are `VERSION_NOTES` in `tools/generate-pi-skills.py`, so each
 regeneration adds them again; if a note's line is gone from the new text, the

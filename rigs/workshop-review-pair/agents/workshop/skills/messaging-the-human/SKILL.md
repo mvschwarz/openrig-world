@@ -195,7 +195,10 @@ That resumes a row blocked on the ask. For a row parked on the person itself,
 A **decision** with a few clear choices can carry `--human-questions-file <path>`:
 a JSON array of 1–4 questions, each
 `{"id", "question", "options": [{"id", "label", "recommended"?}]}` with 2–4
-options (labels up to 75 characters, at most one recommended). The TUI lists
+options (labels up to 75 characters, at most one recommended). Add `"irreversible": true` to a question, or to the one option, whose
+answer can't be undone once acted on: signing a lease or contract, granting bank or account access, paying, a notice to a landlord or
+a customer. Leave it off for choices that can be changed later, like a photo, a draft's wording or one of two dates. Surfaces may ask the
+person to confirm a marked answer; leaving it off never blocks anything. The TUI lists
 each question with its options, and Slack (when alerted) shows each as a row of buttons. Each click records that answer on the item, and
 the decision resolves once every question has one. You then receive one reply
 row listing the answers. In `humanAnswers`, clicked answers are option-id strings.
@@ -211,19 +214,31 @@ answer was already recorded, that final answer set stays intact and the typed
 reply remains in its correlated reply row. Keep the brief complete: the questions
 add buttons, they do not replace the explanation.
 
+The `irreversible` mark first ships in OpenRig 0.8.7, in the daemon (`rig --version` says which one you run, once the daemon
+has been restarted since the last upgrade). On 0.8.2 to 0.8.6 a questions file with it is still accepted, but the mark is
+dropped and no surface asks the person to confirm, so say in the question itself that its answer can't be undone.
+
 Work the person does in **steps** (connect the drive, copy the files, check the
 backup) goes in one decision with one question per step, each with options
 `[{"id": "done", "label": "Done"}, {"id": "not-yet", "label": "Not yet"}]`.
-In Studio's Needs you they can choose Done on one step and press Decide, and the
-card stays open for the rest instead of all or nothing. Each step marked done while others
+In Studio's Needs you each step has its own Done: held a moment with Undo, then
+that step's answer goes by itself, and the card stays open for the rest instead
+of all or nothing. Each step marked done while others
 are open sends you a reply tagged `human-answer-progress`
 ("<person> marked "<step>" done: 2 of 3 done, 1 to go."), which wakes you and
 leaves the decision open; the last step's answer is the ordinary full reply.
 Offer an option with id `done` only on a step: any question offering one counts
 as a step. A step changed back to Not yet before the last one isn't announced.
-A person may also answer the whole card in their own words, such as that it's
-already done: check that the work really is done, then carry on, and tell them if it isn't. Check a ticked step
-the same way before you build on it.
+A person may also answer the whole card. On a card with a words box, they can
+answer it in their own words, such as that it's already done. Where a card
+offers Already done, it sends the fixed words "Already done." (on a card with
+only steps, that's the one whole-card answer). Either way, check that the work really is
+done, then carry on, and tell them if it isn't. Check a ticked step the same way
+before you build on it.
+
+Each step's own Done, held a moment with Undo, and Already done first ship in OpenRig 0.8.7, in the daemon that serves Studio
+(`rig --version` says which one you run, once the daemon has been restarted since the last upgrade). On 0.8.2 to 0.8.6 the
+person chooses Done on a step and presses Decide, answers the whole card in its words box, and no card offers Already done.
 
 The reply for each step marked done first ships in OpenRig 0.8.6, in the daemon (`rig --version` says which one you run, once
 the daemon has been restarted since the last upgrade). On 0.8.2 to 0.8.5 a step marked done is still recorded on the decision,
